@@ -17,26 +17,27 @@ h1 {
 }
 
 .card {
-  width: 200px;           /* однакова ширина */
-  padding: 20px;          /* внутрішній відступ (padding) */
-  margin: 10px;           /* зовнішній відступ (margin) */
+  width: 200px;
+  padding: 20px;
+  margin: 10px;
   background: #fff;
   border-radius: 8px;
-  position: relative;     /* щоб працював z-index */
+  position: relative;
 }
 
-/* Різні варіанти box-shadow */
+
 .card-shadow-1 {
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* м'яка невелика тінь */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
   z-index: 1;
 }
 
 .card-shadow-2 {
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35); /* сильніша й чіткіша тінь */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
   z-index: 2;
 }
 
 .card-shadow-3 {
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); /* найяскравіша тінь */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
   z-index: 3;
 }
+
